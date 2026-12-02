@@ -8,8 +8,8 @@
  * Không thu thập tên, email hay thông tin cá nhân. Âm thanh tự tạo bằng Web Audio.
  */
 'use strict';
-const TAI_IMG = 'assets/tai.png';
-const XIU_IMG = 'assets/xiu.png';
+const TAI_IMG = 'tai.png';
+const XIU_IMG = 'xiu.png';
 const CFG = { MIN: 10000, MAX: 1000000, STEP: 10000, START: 100000, TURN: 15000, ROLL: 2200, SHOW: 3000, READY: 2500 };
 const PEER_PREFIX = 'taixiu-tet-v1-';
 const VERSION = '1.1';
